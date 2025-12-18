@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn
+pandas
+numpy
+requests
+beautifulsoup4
+scikit-learn
+sentence-transformers
